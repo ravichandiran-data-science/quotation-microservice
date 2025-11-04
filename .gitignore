@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+__pycache__/
+
+# Env + secrets
+.env
+.env.*
+
+# Caches & OS files
+*.pyc
+*.log
+.DS_Store
